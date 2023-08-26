@@ -1,1 +1,0 @@
-`@RabbitListener` 혹은 `@RabbitHandler`가 붙은 메서드는 비동기 반환 타입으로 `CompletableFuture<?>`와 `Mono<?>`를 지정할 수 있다.
